@@ -1,6 +1,6 @@
 من مؤلفات Ibn al-Dāya Aḥmad ibn Yūsuf al-Ṭūlūnī
 
-المؤلف: Ibn al-Dāya Aḥmad ibn Yūsuf al-Ṭūlūnī  (ت 340هـ)
+المؤلف: Ibn al-Dāya Aḥmad ibn Yūsuf al-Ṭūlūnī  (ت 340ه)
 العلم: الجوامع والمتفرقات
 المصدر: مجموعة OpenITI، إصدار 2025.1.9
 
@@ -26,7 +26,7 @@ Where the main witness (T) is unintelligible, grammatically ambiguous,
 or omits a segment, the following manuscripts and edition have been
 consulted:
 
-* T 1 : Tehran, Kitābkhāna-yi Millī‎, Ar 392 (a direct copy of T);
+* T 1 : Tehran, Kitābkhāna-yi Millī, Ar 392 (a direct copy of T);
 * E: Escorial, RBMSL, árabe 1829 (without the commentary);
 * M: Martorello’s edition in Franco Martorello and Giuseppe Bezza,
 Aḥmad ibn Yūsuf ibn al-Dāya. Commento al Centiloquio Tolemaico , Milano
